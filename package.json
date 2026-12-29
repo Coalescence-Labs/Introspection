@@ -43,7 +43,7 @@
     "@radix-ui/react-switch": "^1.4.8",
     "@supabase/supabase-js": "^2.121.0",
     "@vercel/analytics": "^2.0.1",
-    "ai": "^6.0.354",
+    "ai": "^6.0.355",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dotenv": "^17.4.2",
@@ -61,10 +61,10 @@
     "zod": "^4.6.7"
   },
   "overrides": {
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "hono": "^4.13.28",
     "fast-uri": "^3.1.9",
-    "@hono/node-server": "^1.19.19",
+    "@hono/node-server": "^1.19.20",
     "@modelcontextprotocol/sdk": "^1.32.3",
     "js-yaml": "^4.3.2",
     "brace-expansion": "^5.1.6",
@@ -81,7 +81,7 @@
     "postcss": "^8.5.35",
     "proxy-addr": "^2.0.8",
     "undici": "^7.30.5",
-    "minimatch": "^11.0.28",
+    "minimatch": "^11.0.30",
     "cross-spawn": "^7.1.1",
     "semver": "^7.8.6"
   }
